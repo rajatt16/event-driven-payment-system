@@ -1,0 +1,27 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: paymentservice
+
+  datasource:
+    url: jdbc:postgresql://payment-db:5434/payment-db
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+  kafka:
+    consumer:
+      bootstrap-servers: kafka:9092
+      group-id: payment-group
+      auto-offset-reset: earliest
+
+    listener:
+      ack-mode: record
+
+    retry:
+      topic:
+        enabled: true

@@ -1,0 +1,21 @@
+server:
+  port: 8083
+
+spring:
+  datasource:
+    url: jdbc:postgresql://ledger-db:5435/ledger-db
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+  kafka:
+    bootstrap-servers: kafka:9092
+    consumer:
+      group-id: ledger-group
+  application:
+    name: ledgerservice
+ledger:
+  system-account-id: 00000000-0000-0000-0000-000000000001
