@@ -11,3 +11,7 @@ docker-compose.override.yml
 
 # Logs
 *.log
+
+.idea/
+target/
+*.iml
