@@ -5,7 +5,7 @@ spring:
   application:
     name: orderservice
   datasource:
-    url: jdbc:postgresql://order_db:5433/order_db
+    url: jdbc:postgresql://order-db:5432/order_db
     username: postgres
     password: postgres
 

@@ -3,7 +3,7 @@ server:
 
 spring:
   datasource:
-    url: jdbc:postgresql://ledger-db:5435/ledger-db
+    url: jdbc:postgresql://ledger-db:5432/ledger_db
     username: postgres
     password: postgres
 
